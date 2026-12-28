@@ -85,10 +85,11 @@ jobs:
           node-version: 24
 
       - name: Set up JDK 17
-        uses: actions/setup-java@v5
+        uses: actions/setup-java@v6
         with:
           java-version: 17
           distribution: 'temurin'
+          verify-signature: true
 
       - run: npm ci
       - run: npm run build
